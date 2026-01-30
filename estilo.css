@@ -1,0 +1,146 @@
+/* estrutura*/
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/*  cabecalho*/
+
+.nome {
+    font-family: 'tituloNome';
+    font-size: 50px;
+
+}
+
+
+.textoFrontEnd {
+    color: #27408B;
+}
+
+.botaoProjetos{
+    border-radius: 30px;
+    background-color:#63B8FF;
+    color: #f1f1f1;
+    border: none;
+}
+
+.botaoProjetos:hover{
+    background-color: #27408B;
+    color: #F5F5F5;
+    
+}
+#conteudoCabecalho{
+    background-color:#F5F5F5;
+}
+
+/*linguagens */
+
+#linguagens{
+      border-radius: 50px;
+     
+
+
+}
+
+.linguagem{
+    border-right: 2px solid gray;
+    
+}
+
+
+/* SobreMim */
+
+.tituloAboutMe{
+     font-family: 'tituloNome';
+     color: #191970;
+
+}
+
+.myInterests{
+       color: #191970;
+
+}
+
+/*fontes */
+
+@font-face {
+    font-family: 'tituloNome';
+    src: url(transfonter.org-20251020-222654/LiberationMono-BoldItalic.woff2);
+}
+
+/* media queries*/
+
+
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+
+    .textoAboutMe{
+        font-size: 10px;
+    }
+   
+
+}
+
+/*Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+    .nome {
+        font-size: 30px;
+    }
+
+    .textoSobreMim {
+        font-size: 10px;
+    }
+
+    .botaoProjetos {
+        width: 40px;
+
+    }
+
+    .iconeContato{
+        margin-top: 10px;
+    }
+
+     #imagemSobreMim{
+        display: none;
+    }
+
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {
+     .botaoProjetos {
+        width: 200px;
+
+    }
+}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {
+
+      .botaoProjetos {
+        width: 90px;
+
+    }
+
+}
+
+/* extra large*/
+
+@media (min-width: 1200px) {
+    
+      .botaoProjetos {
+        width: 200px;
+
+    }
+ }
+
+ /*rodape */
+
+ #rodape{
+    background-color: #BEBEBE;
+
+}
